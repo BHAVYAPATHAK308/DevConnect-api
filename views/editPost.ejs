@@ -1,0 +1,11 @@
+<h2>Edit Post</h2>
+
+<form action="/api/posts/edit/<%= post._id %>" method="POST">
+  <input name="title" value="<%= post.title %>" />
+  <br/><br/>
+
+  <textarea name="content"><%= post.content %></textarea>
+  <br/><br/>
+
+  <button>Update</button>
+</form>

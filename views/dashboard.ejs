@@ -1,0 +1,24 @@
+<h1>Dashboard</h1>
+
+<a href="/create">Create Post</a> |
+<a href="/logout">Logout</a>
+
+<hr/>
+
+<% posts.forEach(p => { %>
+  <div style="border:1px solid black; padding:10px; margin:10px;">
+    
+    <h3><%= p.title %></h3>
+    
+    <p><%= p.content %></p>
+    
+  
+    <small>By: <%= p.author ? p.author.name : "Unknown" %></small>
+    
+    <br/><br/>
+    
+    <a href="/api/posts/edit/<%= p._id %>">Edit</a> |
+    <a href="/api/posts/delete/<%= p._id %>">Delete</a>
+    
+  </div>
+<% }) %>
